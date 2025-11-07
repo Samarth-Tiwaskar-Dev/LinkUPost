@@ -1,0 +1,5 @@
+{
+  "name": "Linkupost",
+  "description": "An AI agent to automate LinkedIn updates. It fetches AI news, summarizes it, generates a professional infographic, and writes an engaging caption, ready for you to post.",
+  "requestFramePermissions": []
+}
